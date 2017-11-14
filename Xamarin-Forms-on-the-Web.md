@@ -6,5 +6,5 @@ The web is the best application distribution platform ever made. Anyone with an 
 
 Getting this right takes a lot of work. You will write two apps - one server and one client. You will draw diagrams and think about data state flows. You will argue about default API parameters. You will struggle with the DOM and CSS because of their richness in both features and history. You will invent your own security token system and it will be hilarious. The web is great, but it demands sacrifices.
 
-Oh, and yes, the server and client are usually written in separate languages so you have that barrier to deal with too. (The node.js crew saw all the challenges of writing a web app and decided that the language barrier was an unnecessary complication and removed that. Bravo.)
+Oh, and yes, the server and client are usually written in different languages so you have that barrier to deal with too. (The node.js crew saw all the challenges of writing a web app and decided that the language barrier was an unnecessary complication and removed that. Bravo.)
 
