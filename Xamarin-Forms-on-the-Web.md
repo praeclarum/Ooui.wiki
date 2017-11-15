@@ -1,4 +1,4 @@
-TLDR: I implemented a web backend for Xamarin Forms so that it can run in any browser. It achieves this without javascript recompilation by turning the browser into a dumb terminal fully under the control of the server (through a library I call Ooui). This crazy model turns out to have a lot of advantages.
+TLDR: I implemented a web backend for Xamarin Forms so that it can run in any browser. It achieves this without javascript recompilation by turning the browser into a dumb terminal fully under the control of the server (through web socket using a library I call [Ooui](https://github.com/praeclarum/Ooui)). This crazy model turns out to have a lot of advantages.
 
 ## A Need
 
@@ -16,6 +16,12 @@ Getting this right certainly is possible but it takes a lot of work. You will wr
 
 ## Something Different
 
-For large web apps that I plan on maintaining for years - those sacrifices - all that work - is worth the investment.
+I was getting tired of writing HTML templates, CSS, REST APIs, and all that other "stuff" that goes into writing a web app. I just wanted to write an app - I didn't want to write all this boilerplate.
 
+I decided that what I really wanted was a way to write web apps that was indistinguishable (from the programmer's perspective) from writing native UI apps. If I wanted a button, I would just `new` it up and add it to other UI elements. If I wanted to handle a click event, I wanted to be able to just subscribe to the event and move on. What I needed was a little magic - something to turn my simple app into the server/client split required by web apps.
 
+That magic is a library I call [Ooui](https://github.com/praeclarum/Ooui). Ooui is a small .NET Standard 2.0 library that contains three interesting pieces of technology:
+
+1. A shadow DOM that gives a .NET interfaces to the web DOM. It has all the usual suspects `<div>`, `<span>`, `<input>`, etc. along with a styling system that leverages all the power of CSS.
+
+2. A state-synchronization system. This is where the magic happens. All shadow DOM elements record all the operations that have ever been performed on them. This includes changes to their state (setting their inner text for example) but also methods that have been called (for instance, drawing commands to `<canvas>`). This state can then be transmitted to the client at any time to fully mirror the server state on the client. With this system, all logic is executed on the server while the client renders the UI. Of course, it also allows for the client to transmit events back to the server so that click events and other DOM events can be handled. This is the part of Ooui that I am the most proud of.
