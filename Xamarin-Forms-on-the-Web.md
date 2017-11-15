@@ -26,16 +26,19 @@ That magic is a library I call [Ooui](https://github.com/praeclarum/Ooui). Ooui 
 
 2. A state-synchronization system. This is where the magic happens. All shadow DOM elements record all the operations that have ever been performed on them. This includes changes to their state (setting their inner text for example) but also methods that have been called (for instance, drawing commands to `<canvas>`). This state can then be transmitted to the client at any time to fully mirror the server state on the client. With this system, all logic is executed on the server while the client renders the UI. Of course, it also allows for the client to transmit events back to the server so that click events and other DOM events can be handled. This is the part of Ooui that I am the most proud of.
 
-3. A self-hosting web server or ASP.NET Core action handlers to make running Ooui very easy. If I want to self-host a button, I simply write:
+3. A self-hosting web server (with web sockets) or ASP.NET Core action handlers to make running Ooui very easy. If I want to self-host a button, I simply write:
 
 ```csharp
 var button = new Button { Text = "Click Me!" };
 button.Clicked += (s, e) => button.Text = "Thanks!";
 
-UI.Publish("/button", button);
+// Start a web server and serve the interactive button at /button
+UI.Publish("/button", button); 
 ```
 
-Alternatively, you can host it on an ASP.NET MVC page:
+I can do this from any platform that supports .NET Standard 2. I can run this on a Mac, Linux, Windows, Raspberry PI, etc.
+
+Alternatively, you can host it on an ASP.NET MVC page if you want it up on the internet:
 
 ```csharp
 public class HomeController : Controller
@@ -45,7 +48,15 @@ public class HomeController : Controller
         var button = new Button { Text = "Click Me!" };
         button.Clicked += (s, e) => button.Text = "Thanks!";
 
-        return new ElementResult (div);
+        // Return interactive elements using the new ElementResult
+        return new ElementResult(div);
     }
 }
 ```
+
+Pretty neat huh?
+
+But one more thing...
+
+## Xamarin.Forms Support
+
