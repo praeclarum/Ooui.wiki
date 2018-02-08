@@ -1,4 +1,4 @@
-### 1. Create a new console app
+### 1. Create a new app
 
 ```bash
 dotnet new console
@@ -11,3 +11,44 @@ dotnet add package Ooui
 ```
 
 ### 3. Write an app
+
+Edit **Program.cs** to be:
+
+```csharp
+using System;
+using Ooui;
+
+namespace O2
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            UI.Publish ("/counter", CreateCounter);
+
+            Console.ReadLine ();
+        }
+        static Element CreateCounter ()
+        {
+            var count = 0;
+            var countLabel = new Span(count.ToString());
+            var upButton = new Button("Increase");
+            var downButton = new Button("Decrease");
+
+            var counter =
+                new Div(new Div(upButton),
+                        new Div(countLabel),
+                        new Div(downButton));
+
+            void ChangeCount(int amount) {
+                count += amount;
+                countLabel.Text = count.ToString();
+            }
+            upButton.Click += (s, e) => ChangeCount(1);
+            downButton.Click += (s, e) => ChangeCount(-1);
+
+            return counter;
+        }
+    }
+}
+```
