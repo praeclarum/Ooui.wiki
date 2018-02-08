@@ -52,3 +52,15 @@ namespace O2
     }
 }
 ```
+
+This is a simple web app with one page `/counter` that contains two button to increase and decrease the displayed count.
+
+### 4. Run the app
+
+```bash
+dotnet run
+```
+
+The web server will run and use port 8080 by default.
+
+To use the app, open [http://localhost:8080/counter](http://localhost:8080/counter)
