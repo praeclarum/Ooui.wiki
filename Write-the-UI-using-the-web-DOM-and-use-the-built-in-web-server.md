@@ -18,7 +18,7 @@ Edit **Program.cs** to be:
 using System;
 using Ooui;
 
-namespace O2
+namespace CounterApp
 {
     class Program
     {
