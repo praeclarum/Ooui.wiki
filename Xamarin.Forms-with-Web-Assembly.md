@@ -67,9 +67,11 @@ namespace MyFormsApp
 }
 ```
 
-This is a little app with a button that counts its click - written using the HTML DOM.
+This is a little app with a button that counts its click.
 
-The last line of `Main` is important - all web assembly apps must `Publish` a root element to be displayed.
+This example builds the UI in code, but you can use XAML instead. Doing so from the command-line is tricky so I suggest using Visual Studio when working with XAML.
+
+The last line of `Main` is important - all web assembly apps must `Publish` a root element to be displayed. The last line converts a Xamarin.Forms `Page` into the `Ooui.Element` that `Publish` expects.
 
 ### 5. Build the app
 
