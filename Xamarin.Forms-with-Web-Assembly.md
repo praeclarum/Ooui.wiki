@@ -1,5 +1,7 @@
 This guide will show you how to use [Ooui.Wasm](https://www.nuget.org/packages/Ooui.Wasm/) to build a Xamarin.Forms app deployed in a [web assembly](https://en.wikipedia.org/wiki/WebAssembly).
 
+You may also wish to read [[Web DOM with Web Assembly|Web-DOM-with-Web-Assembly]] to see how to create web assembly apps that don't use Xamarin.Forms.
+
 All of these steps are written using the command line on Mac, but you can instead use Visual Studio and Windows to accomplish the same thing!
 
 ### 1. Create a new app
