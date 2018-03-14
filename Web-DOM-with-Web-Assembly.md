@@ -107,37 +107,26 @@ namespace MyApp
     {
         static void Main(string[] args)
         {
-            UI.Publish("", CreateCounter());
-        }
+            // Create the UI
+            var button = new Button("Click me!");
 
-        static Element CreateCounter()
-        {
+            // Add some logic to it
             var count = 0;
-            var countLabel = new Span(count.ToString());
-            var upButton = new Button("Increase");
-            var downButton = new Button("Decrease");
+            button.Click += (s, e) => {
+                count++;
+                button.Text = $"Clicked {count} times";
+            };
 
-            var counter =
-                new Div(new Div(upButton),
-                        new Div(countLabel),
-                        new Div(downButton));
-
-            void ChangeCount(int amount) {
-                count += amount;
-                countLabel.Text = count.ToString();
-            }
-            upButton.Click += (s, e) => ChangeCount(1);
-            downButton.Click += (s, e) => ChangeCount(-1);
-
-            return counter;
+            // Publish a root element to be displayed
+            UI.Publish ("", button);
         }
     }
 }
 ```
 
-This is a little app with a counter that can be incremented and decremented - written using the DOM (note the use of `Div` and `Button`).
+This is a little app with a button that counts its click - written using the HTML DOM.
 
-All wasm apps must `Publish` a root element to be displayed.
+The last line of `Main` is important - all web assembly apps must `Publish` a root element to be displayed.
 
 ### 7. Build and run the UI
 
