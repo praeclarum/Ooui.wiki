@@ -54,8 +54,6 @@ In addition to building your app, this will also generate all the files you need
 ```bash
 ls -al bin/Debug/netcoreapp2.0/dist/
 
-drwxr-xr-x  8 fak  staff      256 Mar 14 11:44 .
-drwxr-xr-x  8 fak  staff      256 Mar 14 11:44 ..
 -rw-r--r--  1 fak  staff      960 Mar 14 11:44 index.html
 drwxr-xr-x  4 fak  staff      128 Mar 14 11:44 managed
 -rw-r--r--  1 fak  staff   167240 Feb 28 20:39 mono.js
@@ -69,5 +67,16 @@ drwxr-xr-x  4 fak  staff      128 Mar 14 11:44 managed
 * **mono.wasm** this is it - the big enchilada - mono running in a web assembly.
 * **ooui.js** is the standard Ooui JS library that makes working with the DOM easy.
 * **server.py** is a terrible hack. Sorry. So you would think you can just load **index.html** and see your app run. That would make sense. But that won't work. :-( Problem is, wasm is new and browsers refuse to load it from your local disk. To work around this, we need a dumb static content web server. This is it. [Sorry it's in Python, let's fix that...](https://github.com/praeclarum/Ooui/issues/88)
+* **managed** is a directory that contains your app's assemblies. Let's look:
+
+```bash
+ls -al bin/Debug/netcoreapp2.0/dist/managed/
+
+-rw-r--r--  1 fak  staff     4096 Mar 14 11:44 MyApp.dll
+-rw-r--r--  1 fak  staff  3675136 Feb 28 20:39 mscorlib.dll
+```
+
+We can see that our app is only 4k, but it depends on mscorlib (as all apps do). The total app size is less than 4 MB and caches nicely. (Yes, yes, [we can do better](https://github.com/praeclarum/Ooui/issues/89)!)
 
 ### 5. Run the web assembly app
+
