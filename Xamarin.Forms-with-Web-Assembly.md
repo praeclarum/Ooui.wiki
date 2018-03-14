@@ -5,8 +5,8 @@ All of these steps are written using the command line on Mac, but you can instea
 ### 1. Create a new app
 
 ```bash
-mkdir MyApp
-cd MyApp
+mkdir MyFormsApp
+cd MyFormsApp
 dotnet new console
 ```
 
