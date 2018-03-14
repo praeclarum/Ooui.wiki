@@ -1,4 +1,4 @@
-TLDR: I implemented a web backend for Xamarin Forms so that it can run in any browser. It achieves this without javascript recompilation by turning the browser into a dumb terminal fully under the control of the server (through web socket using a library I call [Ooui](https://github.com/praeclarum/Ooui)). This crazy model turns out to have a lot of advantages.
+TLDR: I implemented a web backend for Xamarin.Forms so that it can run in any browser. It achieves this without javascript recompilation by turning the browser into a dumb terminal fully under the control of the server (through web socket using a library I call [Ooui](https://github.com/praeclarum/Ooui)). This crazy model turns out to have a lot of advantages.
 
 ## A Need
 
@@ -62,15 +62,15 @@ But one more thing...
 
 The DOM is great and all, but what do .NET developers really love when you get right down to it? XAML. This little serialization-format-that-could has become the standard way to build .NET UIs. Whether you're writing a Windows, UWP, or mobile app, you expect there to be XAML support.
 
-So I made XAML work on the web by implementing a new web platform for Xamarin.Forms. Now, any of your Xamarin Forms apps can run on the web using ASP.NET.
+So I made XAML work on the web by implementing a new web platform for Xamarin.Forms. Now, any of your Xamarin.Forms apps can run on the web using ASP.NET.
 
 Xamarin.Forms was not at all on my radar when I was building Ooui. Eventually though I realized that it was the perfect basis for a web version of Forms. I thought the idea to be a little silly to be honest - web developers love their CSS and I didn't think there was much point. But one day I heard someone ask for just that feature and I thought "now we're two".
 
-I had never written a backend for Xamarin Forms but found the process very straightforward and very easy given its open sourceness (e.g. I copied a lot of code from the iOS implementation :-)). There's still a bit of work to be done but Xamarin.Forms and Ooui are getting along like long-lost cousins.
+I had never written a backend for Xamarin.Forms but found the process very straightforward and very easy given its open sourceness (e.g. I copied a lot of code from the iOS implementation :-)). There's still a bit of work to be done but Xamarin.Forms and Ooui are getting along like long-lost cousins.
 
 Animations work, pages and layouts work, styling works (as far as I have implemented), and control renders are currently being implemented. Font's of course are an annoyance and cause a little trouble right now, but it's nothing that can't be fixed.
 
-Once I got Xamarin Forms working on the web I realized how wrong I was for thinking this to be a silly technology. Writing web apps with the Forms API is a real pleasure that I hope you'll get to experience for yourself.
+Once I got Xamarin.Forms working on the web I realized how wrong I was for thinking this to be a silly technology. Writing web apps with the Forms API is a real pleasure that I hope you'll get to experience for yourself.
 
 Now that I am officially releasing Ooui, I want to work on a roadmap. But for now I mostly just want to hear people's opinions. What do you think about all this? What are your concerns? How do you think you could use it? Do you think it's as cool as I do? (Sorry, that last one is a little leading...)
 
