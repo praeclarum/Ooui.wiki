@@ -135,7 +135,9 @@ namespace MyApp
 }
 ```
 
-This is a little app with a counter that can be incremented and decremented written using the DOM (note the use of `Div` and `Button`).
+This is a little app with a counter that can be incremented and decremented - written using the DOM (note the use of `Div` and `Button`).
+
+All wasm apps must `Publish` a root element to be displayed.
 
 ### 7. Build and run the UI
 
