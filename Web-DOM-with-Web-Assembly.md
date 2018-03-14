@@ -107,9 +107,10 @@ namespace MyApp
     {
         static void Main(string[] args)
         {
-            UI.Publish ("", CreateCounter ());
+            UI.Publish("", CreateCounter());
         }
-        static Element CreateCounter ()
+
+        static Element CreateCounter()
         {
             var count = 0;
             var countLabel = new Span(count.ToString());
