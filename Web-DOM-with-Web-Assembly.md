@@ -80,3 +80,15 @@ We can see that our app is only 4k, but it depends on mscorlib (as all apps do).
 
 ### 5. Run the web assembly app
 
+```bash
+cd bin/Debug/netcoreapp2.0/dist
+python server.py
+```
+
+Your app is now running on [http://localhost:8000](http://localhost:8000)
+
+If you open that page you will briefly see "Loading..." and then a blank screen. That's because our app doesn't have a UI and just prints to the console.
+
+If you open the browser's console and refresh the page, then you should see **Hello World!**
+
+
