@@ -106,11 +106,24 @@ drwxr-xr-x  4 fak  staff      128 Mar 14 11:44 managed
 ```bash
 ls -al bin/Debug/netcoreapp2.0/dist/managed/
 
--rw-r--r--  1 fak  staff     4096 Mar 14 11:44 MyApp.dll
--rw-r--r--  1 fak  staff  3675136 Feb 28 20:39 mscorlib.dll
+-rw-r--r--   1 fak  staff   320512 Feb 28 20:39 Microsoft.CSharp.dll
+-rw-r--r--   1 fak  staff   309248 Mar 14 13:22 Mono.Security.dll
+-rw-r--r--   1 fak  staff     5120 Mar 14 13:22 MyFormsApp.dll
+-rw-r--r--   1 fak  staff   632832 Mar 14 13:22 Newtonsoft.Json.dll
+-rw-r--r--   1 fak  staff    84992 Mar 14 13:22 Ooui.Forms.dll
+-rw-r--r--   1 fak  staff    94720 Mar 14 13:22 Ooui.dll
+-rw-r--r--   1 fak  staff  1060864 Feb 28 20:39 System.Core.dll
+-rw-r--r--   1 fak  staff   123392 Feb 28 20:39 System.Numerics.dll
+-rw-r--r--   1 fak  staff   833536 Mar 14 13:22 System.Runtime.Serialization.dll
+-rw-r--r--   1 fak  staff   119808 Feb 28 20:39 System.Xml.Linq.dll
+-rw-r--r--   1 fak  staff  2416128 Feb 28 20:39 System.Xml.dll
+-rw-r--r--   1 fak  staff  2099712 Mar 14 13:22 System.dll
+-rw-r--r--   1 fak  staff   565760 Mar 14 13:22 Xamarin.Forms.Core.dll
+-rw-r--r--   1 fak  staff     5120 Mar 14 13:22 Xamarin.Forms.Platform.dll
+-rw-r--r--   1 fak  staff  3675136 Feb 28 20:39 mscorlib.dll
 ```
 
-We can see that our app is only 4k, but it depends on mscorlib (as all apps do). The total app size is less than 4 MB and caches nicely. (Yes, yes, [we can do better](https://github.com/praeclarum/Ooui/issues/89)!)
+We can see that our app is only 5,120 bytes, but it depends on a plethora of .NET assemblies. Fortunately, these static files cache well. Work is progressing on [linking apps more aggressively](https://github.com/praeclarum/Ooui/issues/89) in order to decrease the size.
 
 ### 6. Run the web assembly app
 
