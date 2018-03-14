@@ -63,7 +63,7 @@ namespace MyFormsApp
             };
 
             // Publish a root element to be displayed
-            UI.Publish("", page.GetOouiElement());
+            UI.Publish("/", page.GetOouiElement());
         }
     }
 }
