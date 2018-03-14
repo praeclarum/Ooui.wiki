@@ -4,7 +4,7 @@ First we will run the default template project that prints "Hello World!" to the
 
 Once that's working, we will build a UI using the HTML DOM.
 
-All of these steps are written using the command line, but you can instead use Visual Studio to accomplish the same thing!
+All of these steps are written using the command line on Mac, but you can instead use Visual Studio and Windows to accomplish the same thing!
 
 ### 1. Create a new app
 
