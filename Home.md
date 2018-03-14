@@ -1,7 +1,8 @@
 ### Getting Started
 
-* [[Web DOM with the built-in web server|Write-the-UI-using-the-web-DOM-and-use-the-built-in-web-server]]
+* [[Web DOM with the Built-in Web Server|Web-DOM-with-the-Built-in-Web-Server]]
 * [[Web DOM with Web Assembly|Web-DOM-with-Web-Assembly]]
+* [[Xamarin.Forms with Web Assembly|Xamarin.Forms-with-Web-Assembly]]
 
 ### Reference
 
