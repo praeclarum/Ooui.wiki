@@ -1,4 +1,4 @@
-This guide will show you how to use **Ooui.Wasm** to build an app deployed in a [web assembly](https://en.wikipedia.org/wiki/WebAssembly).
+This guide will show you how to use [Ooui.Wasm](https://www.nuget.org/packages/Ooui.Wasm/) to build an app deployed in a [web assembly](https://en.wikipedia.org/wiki/WebAssembly).
 
 First we will build the default template project that prints "Hello World!" to the console.
 
