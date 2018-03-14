@@ -69,7 +69,7 @@ namespace MyFormsApp
 }
 ```
 
-This is a little app with a button that counts its click.
+This is a little app with a button that counts its clicks.
 
 This example builds the UI in code, but you can use XAML instead. Doing so from the command-line is tricky so I suggest using Visual Studio when working with XAML.
 
