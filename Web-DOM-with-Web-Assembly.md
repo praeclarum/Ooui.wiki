@@ -13,6 +13,7 @@ All of these steps are written using the command line on Mac, but you can instea
 ```bash
 mkdir MyApp
 cd MyApp
+
 dotnet new console
 ```
 
