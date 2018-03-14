@@ -1,6 +1,6 @@
 This guide will show you how to use Ooui.Wasm to build a web assembly version of your app.
 
-First we will run the default template project that prints "Hello World!" to the console.
+First we will build the default template project that prints "Hello World!" to the console.
 
 Once that's working, we will build a UI using the HTML DOM.
 
