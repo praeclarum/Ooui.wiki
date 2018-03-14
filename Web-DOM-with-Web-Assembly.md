@@ -49,7 +49,7 @@ namespace MyApp
 dotnet build
 ```
 
-(The first time you build with Ooui.Wasm will be slow. That's because it's downloading the mono wasm SDK.)
+(The first build will be slow because it's downloading the mono wasm SDK.)
 
 In addition to building your app, this will also generate all the files you need to run your app in a web assembly. Those files are put in the **dist** directory. Let's take a look:
 
