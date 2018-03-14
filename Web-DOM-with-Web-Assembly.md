@@ -91,4 +91,59 @@ If you open that page you will briefly see "Loading..." and then a blank screen.
 
 If you open the browser's console and refresh the page, then you should see **Hello World!**
 
+Hit `Ctrl+C` to kill the web server.
+
+### 6. Build a UI
+
+Edit **Program.cs** to be:
+
+```csharp
+using System;
+using Ooui;
+
+namespace MyApp
+{
+    class Program
+    {
+        static void Main(string[] args)
+        {
+            UI.Publish ("", CreateCounter ());
+        }
+        static Element CreateCounter ()
+        {
+            var count = 0;
+            var countLabel = new Span(count.ToString());
+            var upButton = new Button("Increase");
+            var downButton = new Button("Decrease");
+
+            var counter =
+                new Div(new Div(upButton),
+                        new Div(countLabel),
+                        new Div(downButton));
+
+            void ChangeCount(int amount) {
+                count += amount;
+                countLabel.Text = count.ToString();
+            }
+            upButton.Click += (s, e) => ChangeCount(1);
+            downButton.Click += (s, e) => ChangeCount(-1);
+
+            return counter;
+        }
+    }
+}
+```
+
+This is a little app with a counter that can be incremented and decremented written using the DOM (note the use of `Div` and `Button`).
+
+### 7. Build and run the UI
+
+```bash
+dotnet build
+
+cd bin/Debug/netcoreapp2.0/dist
+python server.py
+```
+
+Now when you go to [http://localhost:8000](http://localhost:8000) you will see the counter UI!
 
