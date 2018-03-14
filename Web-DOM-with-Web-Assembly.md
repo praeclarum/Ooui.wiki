@@ -120,7 +120,7 @@ namespace MyApp
             };
 
             // Publish a root element to be displayed
-            UI.Publish ("", button);
+            UI.Publish ("/", button);
         }
     }
 }
