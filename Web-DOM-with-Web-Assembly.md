@@ -150,3 +150,9 @@ python server.py
 
 Now when you go to [http://localhost:8000](http://localhost:8000) you will see the counter UI!
 
+
+### 8. Deploying your Web App
+
+Since web assembly apps run locally in the browser, serving them is a breeze.
+
+Copy the **dist** directory to your favorite static web server. That server can be anything from Azure, to Amazon S3, to some Apache Thing running Linux Something.
