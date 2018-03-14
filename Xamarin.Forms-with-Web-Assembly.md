@@ -110,22 +110,22 @@ ls -al bin/Debug/netcoreapp2.0/dist/managed/
 
 We can see that our app is only 4k, but it depends on mscorlib (as all apps do). The total app size is less than 4 MB and caches nicely. (Yes, yes, [we can do better](https://github.com/praeclarum/Ooui/issues/89)!)
 
-### 5. Run the web assembly app
+### 6. Run the web assembly app
 
 ```bash
 cd bin/Debug/netcoreapp2.0/dist
 python server.py
 ```
 
-Your app is now running on [http://localhost:8000](http://localhost:8000)
+Your app is now running on [http://localhost:8000](http://localhost:8000).
 
-If you open that page you will briefly see "Loading..." and then a blank screen. That's because our app doesn't have a UI and just prints to the console.
+(If you're on Windows, you might have to [install Python first](https://www.python.org/downloads/).)
 
-If you open the browser's console and refresh the page, then you should see **Hello World!**
+If you open that page you will briefly see "Loading..." and then a giant blue button will appear. Click away!
 
 Hit `Ctrl+C` to kill the web server.
 
-### 6. Deploying your Web App
+### 7. Deploying your Web App
 
 Since web assembly apps run locally in the browser, serving them is a breeze.
 
