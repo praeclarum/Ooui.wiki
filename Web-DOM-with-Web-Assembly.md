@@ -4,6 +4,8 @@ First we will build the default template project that prints "Hello World!" to t
 
 Once that's working, we will build a UI using the HTML DOM.
 
+You may also wish to read [[Xamarin.Forms with Web Assembly|Xamarin.Forms-with-Web-Assembly]] to see how to create web assembly apps using Xamarin.Forms.
+
 All of these steps are written using the command line on Mac, but you can instead use Visual Studio and Windows to accomplish the same thing!
 
 ### 1. Create a new app
