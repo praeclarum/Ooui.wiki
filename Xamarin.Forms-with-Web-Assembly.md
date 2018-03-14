@@ -9,6 +9,7 @@ All of these steps are written using the command line on Mac, but you can instea
 ```bash
 mkdir MyFormsApp
 cd MyFormsApp
+
 dotnet new console
 ```
 
