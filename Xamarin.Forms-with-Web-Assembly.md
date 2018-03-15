@@ -15,7 +15,7 @@ dotnet new console
 
 ### 2. Reference Ooui.Wasm
 
-`Ooui.Wasm` is a package that references the `Ooui` package and contains a build target to generate the web assembly build.
+`Ooui.Wasm` is a package that contains a build target to generate the web assembly build.
 
 ```bash
 dotnet add package Ooui.Wasm
