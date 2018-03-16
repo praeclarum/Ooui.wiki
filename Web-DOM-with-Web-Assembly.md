@@ -87,7 +87,7 @@ We can see that our app is only 4k, but it depends on mscorlib (as all apps do).
 dotnet serve -p 8000 bin/Debug/netcoreapp2.0/dist
 ```
 
-This command requires that you install [dotnet-serve](https://github.com/natemcmaster/dotnet-serve) a great little web server you can run anywhere.
+This command requires that you install [dotnet-serve](https://github.com/natemcmaster/dotnet-serve) - a great little web server you can run anywhere.
 
 Alternatively, you can run this python script:
 
