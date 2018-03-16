@@ -101,7 +101,7 @@ drwxr-xr-x  4 fak  staff      128 Mar 14 11:44 managed
 * **mono.js** is a bridge between the browser's javascript world and mono running in the web assembly. You can blissfully ignore its banality.
 * **mono.wasm** this is it - the big enchilada - mono running in a web assembly.
 * **ooui.js** is the standard Ooui JS library that makes working with the DOM easy.
-* **server.py** is a terrible hack. Sorry. So you would think you can just load **index.html** and see your app run. That would make sense. But that won't work. :-( Problem is, wasm is new and browsers refuse to load it from your local disk. To work around this, we need a dumb static content web server. This is it. [Sorry it's in Python, let's fix that...](https://github.com/praeclarum/Ooui/issues/88)
+* **server.py** is a little web server to host these files (though [dotnet-serve](https://github.com/natemcmaster/dotnet-serve) is recommended).
 * **managed** is a directory that contains your app's assemblies. Let's look:
 
 ```bash
