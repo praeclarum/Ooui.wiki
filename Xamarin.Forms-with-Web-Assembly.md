@@ -129,6 +129,14 @@ We can see that our app is only 5,120 bytes, but it depends on a plethora of .NE
 ### 6. Run the web assembly app
 
 ```bash
+dotnet serve -p 8000 bin/Debug/netcoreapp2.0/dist
+```
+
+This command requires that you install [dotnet-serve](https://github.com/natemcmaster/dotnet-serve) a great little web server you can run anywhere.
+
+Alternatively, you can run this python script:
+
+```bash
 cd bin/Debug/netcoreapp2.0/dist
 python server.py
 ```
