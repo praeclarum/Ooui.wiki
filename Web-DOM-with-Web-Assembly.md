@@ -144,8 +144,7 @@ The last line of `Main` is important - all web assembly apps must `Publish` a ro
 ```bash
 dotnet build
 
-cd bin/Debug/netcoreapp2.0/dist
-python server.py
+dotnet serve -p 8000 bin/Debug/netcoreapp2.0/dist
 ```
 
 Now when you go to [http://localhost:8000](http://localhost:8000) you will see the counter UI!
